@@ -1,0 +1,31 @@
+{
+  "url": "https://example.com",
+  "timestamp": "2025-11-26T17:58:02.381Z",
+  "classification": "AAA (no automated violations)",
+  "violationsCount": 2,
+  "failingCriteria": [],
+  "violations": [
+    {
+      "id": "landmark-one-main",
+      "help": "Document should have one main landmark",
+      "impact": "moderate",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "nodeCount": 1
+    },
+    {
+      "id": "region",
+      "help": "All page content should be contained by landmarks",
+      "impact": "moderate",
+      "tags": [
+        "cat.keyboard",
+        "best-practice",
+        "RGAAv4",
+        "RGAA-9.2.1"
+      ],
+      "nodeCount": 1
+    }
+  ]
+}

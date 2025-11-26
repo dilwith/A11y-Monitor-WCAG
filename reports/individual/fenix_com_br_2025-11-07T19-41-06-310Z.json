@@ -1,0 +1,163 @@
+{
+  "url": "https://fenix.com.br/blogs",
+  "timestamp": "2025-11-07T19:41:06.309Z",
+  "classification": "Below A (does not meet Level A)",
+  "violationsCount": 10,
+  "failingCriteria": [
+    "4.1.2",
+    "1.4.3",
+    "1.4.1",
+    "2.4.4"
+  ],
+  "violations": [
+    {
+      "id": "button-name",
+      "help": "Buttons must have discernible text",
+      "impact": "critical",
+      "tags": [
+        "cat.name-role-value",
+        "wcag2a",
+        "wcag412",
+        "section508",
+        "section508.22.a",
+        "TTv5",
+        "TT6.a",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "ACT",
+        "RGAAv4",
+        "RGAA-11.9.1"
+      ],
+      "nodeCount": 1
+    },
+    {
+      "id": "color-contrast",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "impact": "serious",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "ACT",
+        "RGAAv4",
+        "RGAA-3.2.1"
+      ],
+      "nodeCount": 21
+    },
+    {
+      "id": "empty-heading",
+      "help": "Headings should not be empty",
+      "impact": "minor",
+      "tags": [
+        "cat.name-role-value",
+        "best-practice"
+      ],
+      "nodeCount": 2
+    },
+    {
+      "id": "heading-order",
+      "help": "Heading levels should only increase by one",
+      "impact": "moderate",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "nodeCount": 1
+    },
+    {
+      "id": "label",
+      "help": "Form elements must have labels",
+      "impact": "critical",
+      "tags": [
+        "cat.forms",
+        "wcag2a",
+        "wcag412",
+        "section508",
+        "section508.22.n",
+        "TTv5",
+        "TT5.c",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "ACT",
+        "RGAAv4",
+        "RGAA-11.1.1"
+      ],
+      "nodeCount": 1
+    },
+    {
+      "id": "landmark-complementary-is-top-level",
+      "help": "Aside should not be contained in another landmark",
+      "impact": "moderate",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "nodeCount": 4
+    },
+    {
+      "id": "landmark-unique",
+      "help": "Landmarks should have a unique role or role/label/title (i.e. accessible name) combination",
+      "impact": "moderate",
+      "tags": [
+        "cat.semantics",
+        "best-practice"
+      ],
+      "nodeCount": 1
+    },
+    {
+      "id": "link-in-text-block",
+      "help": "Links must be distinguishable without relying on color",
+      "impact": "serious",
+      "tags": [
+        "cat.color",
+        "wcag2a",
+        "wcag141",
+        "TTv5",
+        "TT13.a",
+        "EN-301-549",
+        "EN-9.1.4.1",
+        "RGAAv4",
+        "RGAA-10.6.1"
+      ],
+      "nodeCount": 1
+    },
+    {
+      "id": "link-name",
+      "help": "Links must have discernible text",
+      "impact": "serious",
+      "tags": [
+        "cat.name-role-value",
+        "wcag2a",
+        "wcag244",
+        "wcag412",
+        "section508",
+        "section508.22.a",
+        "TTv5",
+        "TT6.a",
+        "EN-301-549",
+        "EN-9.2.4.4",
+        "EN-9.4.1.2",
+        "ACT",
+        "RGAAv4",
+        "RGAA-6.2.1"
+      ],
+      "nodeCount": 1
+    },
+    {
+      "id": "region",
+      "help": "All page content should be contained by landmarks",
+      "impact": "moderate",
+      "tags": [
+        "cat.keyboard",
+        "best-practice",
+        "RGAAv4",
+        "RGAA-9.2.1"
+      ],
+      "nodeCount": 1
+    }
+  ]
+}

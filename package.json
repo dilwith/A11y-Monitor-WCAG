@@ -1,0 +1,73 @@
+{
+  "name": "a11y-monitor",
+  "version": "1.0.0",
+  "description": "🌐 Ferramenta open source para análise automatizada de acessibilidade web WCAG usando Playwright e Axe-core",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:a11y": "playwright test tests/a11y.spec.ts",
+    "test:single": "node ./scripts/test-single-site.js",
+    "test:advanced": "node ./scripts/advanced-analysis.js",
+    "test:all-sites": "node ./scripts/test-all-sites.js",
+    "crawl": "node ./scripts/crawl-and-audit.js",
+    "crawl:deep": "node ./scripts/crawl-and-audit.js",
+    "lint": "echo 'Linting not configured yet'",
+    "lint:fix": "echo 'Auto-fix not configured yet'",
+    "setup": "npm install && echo '✅ Setup completo! Execute npm start para iniciar o servidor.'"
+  },
+  "keywords": [
+    "accessibility",
+    "a11y",
+    "wcag",
+    "web-accessibility",
+    "playwright",
+    "axe-core",
+    "audit",
+    "testing",
+    "automation",
+    "compliance",
+    "web-standards",
+    "inclusive-design",
+    "disability",
+    "usability",
+    "screen-reader",
+    "aria",
+    "semantic-html",
+    "open-source"
+  ],
+  "author": {
+    "name": "A11y Monitor Contributors",
+    "email": "seu-email@exemplo.com",
+    "url": "https://github.com/SEU-USUARIO/a11y-monitor"
+  },
+  "license": "MIT",
+  "type": "commonjs",
+  "homepage": "https://github.com/SEU-USUARIO/a11y-monitor#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SEU-USUARIO/a11y-monitor.git"
+  },
+  "bugs": {
+    "url": "https://github.com/SEU-USUARIO/a11y-monitor/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=8.0.0"
+  },
+  "os": [
+    "win32",
+    "darwin",
+    "linux"
+  ],
+  "devDependencies": {
+    "@axe-core/playwright": "^4.11.0",
+    "@playwright/test": "^1.56.1",
+    "@types/node": "^24.9.1"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
